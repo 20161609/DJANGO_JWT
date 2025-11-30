@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Envs
+.venv/
+env/
+venv/
+
+# Django
+staticfiles/
+media/
+
+# OS
+.DS_Store
+
+# Env
+.env
